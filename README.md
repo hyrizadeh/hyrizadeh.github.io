@@ -1,6 +1,6 @@
 # Mohamad Haerizadeh — private homepage working copy
 
-This repository contains the source for a personal academic homepage. It is intended to remain **private during development**. GitHub Pages is not enabled.
+This repository contains the source for a personal academic homepage. It is intended to remain **private during development**. I have not enabled GitHub Pages.
 
 ## Contents
 
@@ -13,9 +13,9 @@ This repository contains the source for a personal academic homepage. It is inte
 
 The repository is private, so only people with repository access can view its source and stored files. This does **not** create a privately hosted website.
 
-On a personal GitHub Free account, GitHub Pages requires a public repository. GitHub's access-controlled private Pages feature is available for organisations using GitHub Enterprise Cloud. Therefore, Pages should remain disabled during this private development stage.
+GitHub Pages can publish from private repositories on eligible paid plans, but a site is publicly available by default even when its source repository is private. GitHub's access-controlled private Pages publishing is limited to organisations using GitHub Enterprise Cloud. On GitHub Free personal accounts, Pages requires a public repository. For these reasons, keep Pages disabled during this private development stage.
 
-Do not enable Pages or change this repository's visibility until you have decided to publish the homepage. If a public Pages site is enabled later, the site and its hosted documents will be publicly accessible.
+Do not enable Pages or change this repository's visibility until you have decided how the homepage should be hosted. If a public Pages site is enabled later, the site and its hosted documents will be publicly accessible.
 
 ## Document library
 
