@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Academic homepage of Mohamad Haerizadeh.">
+<meta name="author" content="Mohamad Haerizadeh">
+<title>Mohamad Haerizadeh — Homepage</title>
+<style>
+:root{--ink:#26364a;--navy:#162b43;--muted:#667487;--line:#e2e7ed;--paper:#fbfaf7;--accent:#a77b40;--soft:#f4eee4;--max:1080px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 Georgia,"Times New Roman",serif}
+a{color:#855f2e;text-underline-offset:3px}a:hover{color:#513918}
+.wrap{width:min(calc(100% - 3rem),var(--max));margin-inline:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}.head{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:1rem}.brand{font:700 1.2rem Arial,sans-serif;color:var(--navy);text-decoration:none;letter-spacing:-.06em}.brand span{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.15rem}nav a{font:600 .76rem Arial,sans-serif;color:#536174;text-decoration:none}
+.private{background:#fff5e4;border-bottom:1px solid #e8d6b7;color:#76582e;font: .76rem/1.5 Arial,sans-serif}.private .wrap{min-height:46px;display:flex;align-items:center;gap:.7rem}.dot{height:8px;width:8px;border-radius:50%;background:#a77b40;flex:none}.private strong{text-transform:uppercase;letter-spacing:.08em}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:3rem;padding-block:5.2rem 4rem}.eyebrow{margin:0 0 .9rem;color:var(--accent);font:700 .68rem Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+h1{margin:0;color:var(--navy);font-size:clamp(2.8rem,6vw,4.7rem);font-weight:400;letter-spacing:-.065em;line-height:1.03}.role{margin:1.2rem 0 .25rem;font-size:1.25rem;color:#44566b}.affiliation{margin:.1rem 0 1.1rem;color:var(--muted)}
+.contact{font-size:.9rem}.profiles{display:flex;flex-wrap:wrap;gap:.35rem 1rem;margin-top:1rem;font: .78rem Arial,sans-serif}
+.aside{align-self:center;background:#fff;padding:1.7rem;border:1px solid var(--line);border-top:3px solid var(--accent)}.monogram{display:grid;place-items:center;width:68px;height:68px;border-radius:50%;background:var(--soft);color:#805d30;font:700 1.4rem Arial,sans-serif;margin-bottom:1.2rem}.aside small{color:var(--muted);font:700 .66rem Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em}.aside p{margin:.45rem 0 1rem;line-height:1.9}.id{display:flex;justify-content:space-between;gap:.5rem;border-top:1px solid var(--line);padding-top:.6rem;margin-top:.6rem;font: .72rem Arial,sans-serif}.id span{color:var(--muted)}
+section.content{display:grid;grid-template-columns:minmax(180px,.7fr) minmax(0,1.6fr);gap:3rem;padding:3.4rem 0;border-top:1px solid var(--line);scroll-margin-top:1.3rem}.section-title{margin:0;color:var(--navy);font-size:2rem;font-weight:400;letter-spacing:-.04em;line-height:1.15}.body{min-width:0}.lead{color:#43566d;font-size:1.1rem;margin-top:0}
+ul.interests{display:grid;grid-template-columns:1fr 1fr;gap:.4rem 1.7rem;padding:0;list-style:none}ul.interests li:before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--accent);margin:0 .7rem .15rem 0}
+h3.sub{margin:1.8rem 0 .9rem;color:var(--accent);font:700 .7rem Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}.paper{padding:0 0 1.1rem 1rem;border-left:2px solid #dbc8aa;margin:0 0 1rem}.title{margin:0 0 .2rem;font-size:1.08rem;line-height:1.45}.meta{margin:0;color:var(--muted);font-size:.87rem}.links{font:.77rem Arial,sans-serif;margin:.35rem 0 0;display:flex;flex-wrap:wrap;gap:.3rem .8rem}.papers{padding-left:1.3rem}.papers li{padding-left:.25rem;margin-bottom:1.15rem}.papers li::marker{color:var(--accent)}
+.library-intro{color:var(--muted);font-size:.92rem}.library-item{padding:1rem 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem}.library-item:first-child{border-top:1px solid var(--line)}.actions{display:flex;flex-direction:column;align-items:flex-start;gap:.35rem;white-space:nowrap;font: .75rem Arial,sans-serif}.pending{font-style:italic;color:var(--muted)}.note{color:var(--muted);font-size:.82rem}
+.event,.education{display:grid;grid-template-columns:145px 1fr;gap:1.2rem;padding:0 0 1.3rem;margin:0 0 1.2rem;border-bottom:1px solid var(--line)}.date{color:var(--muted);font:700 .7rem Arial,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+footer{margin-top:1rem;background:var(--navy);color:#d9e0e8}.foot{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:1rem;font:.8rem Arial,sans-serif}.foot a{color:#d9e0e8}
+@media(max-width:760px){.head{align-items:flex-start;flex-direction:column;padding-block:1rem}.hero{grid-template-columns:1fr;padding-block:3.5rem 2.8rem;gap:2rem}.aside{max-width:440px}section.content{grid-template-columns:1fr;gap:1.2rem;padding-block:2.7rem}}
+@media(max-width:520px){.wrap{width:calc(100% - 2rem)}nav{gap:.55rem .9rem}nav a{font-size:.7rem}ul.interests{grid-template-columns:1fr}.library-item{flex-direction:column}.actions{flex-direction:row;flex-wrap:wrap}.event,.education{grid-template-columns:1fr;gap:.35rem}.foot{align-items:flex-start;justify-content:center;flex-direction:column;padding-block:1.1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap head"><a class="brand" href="#top">MH<span>.</span></a><nav aria-label="Main navigation"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#library">Books &amp; Preprints</a><a href="#talks">Talks</a><a href="#education">Education</a></nav></div></header>
+<div class="private"><div class="wrap"><span class="dot" aria-hidden="true"></span><strong>Private working copy</strong><span>This homepage is being prepared in a private repository and has not been published.</span></div></div>
+<main id="top" class="wrap">
+<section class="hero">
+<div><p class="eyebrow">Academic homepage</p><h1>Mohamad<br>Haerizadeh</h1><p class="role">Postdoctoral Researcher</p><p class="affiliation">Institute for Research in Fundamental Sciences (<a href="https://ipm.ac.ir/" target="_blank" rel="noopener noreferrer">IPM</a>), Iran</p>
+<p class="contact">Email: <a href="mailto:hyrizadeh@gmail.com">hyrizadeh@gmail.com</a> · <a href="mailto:hyrizadeh@ipm.ir">hyrizadeh@ipm.ir</a></p>
+<div class="profiles"><a href="https://www.alphaxiv.org/@mohamad-haerizadeh">alphaXiv</a><a href="https://scholar.google.com/citations?hl=en&amp;user=peLcg9kAAAAJ">Google Scholar</a><a href="https://www.researchgate.net/profile/Mohamad-Haerizadeh">ResearchGate</a><a href="https://www.mathgenealogy.org/id.php?id=344441">Math Genealogy</a><a href="https://mathscinet.ams.org/mathscinet/MRAuthorID/1642137">MathSciNet</a><a href="https://orcid.org/0009-0002-7391-8579">ORCID</a></div></div>
+<aside class="aside"><div class="monogram" aria-hidden="true">MH</div><small>Research areas</small><p>Representation theory<br>τ-tilting and silting theory<br>Stability conditions<br>Cluster algebras</p><div class="id"><span>MathSciNet</span><strong>1642137</strong></div><div class="id"><span>ORCID</span><strong>0009-0002-7391-8579</strong></div></aside>
+</section>
+<section class="content" id="research"><div><p class="eyebrow">01 / Research</p><h2 class="section-title">Research interests</h2></div><div class="body"><p class="lead">My research interests lie in representation theory and its interactions with related areas of mathematics.</p><ul class="interests"><li>Representation theory of algebras</li><li>τ-tilting and silting theory</li><li>Stability conditions</li><li>Cluster algebras</li></ul></div></section>
+<section class="content" id="publications"><div><p class="eyebrow">02 / Research output</p><h2 class="section-title">Publications &amp; preprints</h2></div><div class="body"><h3 class="sub">Publication</h3><article class="paper"><p class="title"><a href="https://doi.org/10.1016/j.jalgebra.2024.11.005">The non-decreasing condition on g-vectors</a></p><p class="meta">Mohamad Haerizadeh and Siamak Yassemi</p><p class="meta"><em>Journal of Algebra</em>, 665 (2025), 571–595.</p><p class="links"><a href="https://arxiv.org/abs/2401.07328">arXiv:2401.07328</a><a href="https://doi.org/10.1016/j.jalgebra.2024.11.005">DOI</a></p></article>
+<h3 class="sub">Preprints</h3><ol class="papers">
+<li><p class="title"><a href="https://arxiv.org/abs/2612.06818">Finite determinacy for two-term complexes over completed basic algebras</a></p><p class="meta">Jiarui Fei, Mohamad Haerizadeh and Toshiya Yurikusa</p><p class="links"><a href="https://arxiv.org/abs/2612.06818">arXiv:2612.06818</a></p></li>
+<li><p class="title"><a href="https://arxiv.org/abs/2512.06623">Stable Brauer-Thrall II′ conjecture for finite-dimensional Jacobian algebras</a></p><p class="meta">Mohamad Haerizadeh and Toshiya Yurikusa</p><p class="links"><a href="https://arxiv.org/abs/2512.06623">arXiv:2512.06623</a></p></li>
+<li><p class="title"><a href="https://arxiv.org/abs/2507.04570">Finite-dimensional Jacobian algebras: Finiteness and tameness</a></p><p class="meta">Mohamad Haerizadeh and Toshiya Yurikusa</p><p class="links"><a href="https://arxiv.org/abs/2507.04570">arXiv:2507.04570</a></p></li>
+<li><p class="title"><a href="https://arxiv.org/abs/2501.15822">The cones of g-vectors</a></p><p class="meta">Mohamad Haerizadeh and Siamak Yassemi</p><p class="links"><a href="https://arxiv.org/abs/2501.15822">arXiv:2501.15822</a></p></li>
+</ol></div></section>
+<section class="content" id="library"><div><p class="eyebrow">03 / Document library</p><h2 class="section-title">Books &amp; Preprints</h2></div><div class="body"><p class="library-intro">A developing catalogue of books, textbooks, preprints, and mathematical notes. Entries will include browser reading and direct download links when the corresponding files are added and cleared for distribution.</p>
+<h3 class="sub">Books and textbooks</h3><p class="note">The book collection is being organised. No book PDFs have been added to this working copy yet.</p>
+<h3 class="sub">Preprints</h3>
+<div class="library-item"><div><p class="title">Finite determinacy for two-term complexes over completed basic algebras</p><p class="meta">Jiarui Fei, Mohamad Haerizadeh and Toshiya Yurikusa · arXiv:2612.06818</p></div><div class="actions"><a href="https://arxiv.org/pdf/2612.06818">Read PDF on arXiv</a><span class="pending">Website copy pending</span></div></div>
+<div class="library-item"><div><p class="title">Stable Brauer-Thrall II′ conjecture for finite-dimensional Jacobian algebras</p><p class="meta">Mohamad Haerizadeh and Toshiya Yurikusa · arXiv:2512.06623</p></div><div class="actions"><a href="https://arxiv.org/pdf/2512.06623">Read PDF on arXiv</a><span class="pending">Website copy pending</span></div></div>
+<div class="library-item"><div><p class="title">Finite-dimensional Jacobian algebras: Finiteness and tameness</p><p class="meta">Mohamad Haerizadeh and Toshiya Yurikusa · arXiv:2507.04570</p></div><div class="actions"><a href="https://arxiv.org/pdf/2507.04570">Read PDF on arXiv</a><span class="pending">Website copy pending</span></div></div>
+<div class="library-item"><div><p class="title">The cones of g-vectors</p><p class="meta">Mohamad Haerizadeh and Siamak Yassemi · arXiv:2501.15822</p></div><div class="actions"><a href="https://arxiv.org/pdf/2501.15822">Read PDF on arXiv</a><span class="pending">Website copy pending</span></div></div>
+<p class="note">The arXiv PDFs remain publicly available on arXiv regardless of this private repository's access settings. Website-hosted copies can be added later after confirming the appropriate version and distribution permissions.</p></div></section>
+<section class="content" id="talks"><div><p class="eyebrow">04 / Presentations</p><h2 class="section-title">Selected talks</h2></div><div class="body">
+<article class="event"><p class="date">24 September 2025</p><div><p class="title">Mutations of Jacobian algebras</p><p class="meta">Seminar on Homological Algebra (SAHHAS), Universidad de Buenos Aires, Buenos Aires, Argentina.</p><p class="links"><a href="https://1drv.ms/o/c/c90f16162e8d6cb2/EpduH187IV5NiWBGJjS0Tg4BpIxX-CwT0Tv5IW4IKm6vrg?e=AD11ht">Slides</a></p></div></article>
+<article class="event"><p class="date">10 June 2025</p><div><p class="title">Generic decompositions of g-vectors</p><p class="meta">Tokyo–Nagoya Algebra Seminar.</p><p class="links"><a href="https://1drv.ms/o/c/c90f16162e8d6cb2/EpduH187IV5NiWBGJjS0Tg4BpIxX-CwT0Tv5IW4IKm6vrg?e=AD11ht">Slides</a><a href="https://www.math.nagoya-u.ac.jp/~aaron.chan/TNAseminar.html">Seminar page</a></p></div></article>
+</div></section>
+<section class="content" id="education"><div><p class="eyebrow">05 / Background</p><h2 class="section-title">Education</h2></div><div class="body">
+<article class="education"><p class="date">2025</p><div><p class="title">Doctor of Philosophy in Mathematical Science</p><p class="meta"><a href="https://ut.ac.ir/en">University of Tehran</a>, Iran.</p><p class="meta">Supervisor: <a href="https://orcid.org/0000-0001-9560-7697">Siamak Yassemi</a>.</p></div></article>
+<article class="education"><p class="date">2019</p><div><p class="title">Master of Mathematical Science</p><p class="meta"><a href="https://ut.ac.ir/en">University of Tehran</a>, Iran.</p><p class="meta">Supervisor: <a href="https://orcid.org/0000-0001-9560-7697">Siamak Yassemi</a>.</p></div></article>
+</div></section>
+</main>
+<footer><div class="wrap foot"><strong>Mohamad Haerizadeh</strong><span><a href="mailto:hyrizadeh@gmail.com">Contact</a> · <a href="#top">Back to top ↑</a></span></div></footer>
+</body>
+</html>
